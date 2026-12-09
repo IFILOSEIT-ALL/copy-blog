@@ -113,5 +113,17 @@
 			"UI"
 		],
 		"stars": 4
+	},
+	{
+		"name": "呼吸像素",
+		"logo": "https://pixel.fgtca.com/favicon.png",
+		"url": "https://pixel.fgtca.com/",
+		"description": "像素图拖进PixelBreath，在图上涂出头发、裙摆、尾巴这些会动的部件，它就会自动做出待机动画：呼吸、眨眼、头发跟着身体飘,可以导出成 GIF 或精灵表",
+		"tags": [
+			"美术",
+			"像素",
+			"AI"
+		],
+		"stars": 5
 	}
 ]
